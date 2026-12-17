@@ -4,7 +4,7 @@
 # kubectl is built from source: the 1.36 and 1.37 release binaries ship x/net with a critical CVE
 # (GO-2026-6612). kubectl/ is upstream's main.go with go.sum pinning every module. Drop this stage
 # once a release ships x/net >= 0.60.0.
-FROM golang:1.27.3@sha256:e519d3b0a5b285e5aa53ab9eef02bc6bbb9cb04608389b743a136a9ce75f0d1e AS kubectl
+FROM golang:1.27.5@sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb AS kubectl
 ARG KUBECTL_VERSION=1.37.2
 ARG KUBECTL_COMMIT=c50e5395f1ae2d4a2c05f28fdcc38c0916cc1a32
 ENV CGO_ENABLED=0 GOFLAGS="-trimpath"
