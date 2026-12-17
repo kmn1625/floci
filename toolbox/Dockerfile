@@ -19,7 +19,7 @@ RUN v="v${KUBECTL_VERSION}" major="${KUBECTL_VERSION%%.*}" minor="${KUBECTL_VERS
     && go build -mod=readonly -ldflags "$ld" -o /out/kubectl .
 
 # 3.14, as the devops engine: Dependabot offered 3.15.0, which carries a critical CVE fixed in 3.15.2.
-FROM python:3.14.10-slim@sha256:9aaa474097d094040649f2162a627c0049b408f52138d980916788d80f04802f
+FROM python:3.15.3-slim@sha256:b70a7fb3e60ceaf202ec9643be7d05cfddd334840ec58c54cda64242d743e41d
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
